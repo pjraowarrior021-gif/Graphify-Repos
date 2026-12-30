@@ -9,14 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="https://pjraowarrior021-gif.github.io/graphify-repos/"><img alt="Live Graph" src="https://img.shields.io/badge/Live_Graph-Open_Map-C2410C?style=flat-square&logo=githubpages&logoColor=white" /></a>
+  <a href="https://pjraowarrior021-gif.github.io/Graphify-Repos/"><img alt="Live Graph" src="https://img.shields.io/badge/Live_Graph-Open_Map-C2410C?style=flat-square&logo=githubpages&logoColor=white" /></a>
   <img alt="Graphify 0.9.133" src="https://img.shields.io/badge/Graphify-0.9.133-334155?style=flat-square" />
   <img alt="Nodes" src="https://img.shields.io/badge/Nodes-7,998-4D7C0F?style=flat-square" />
   <img alt="Edges" src="https://img.shields.io/badge/Edges-20,470-18181B?style=flat-square" />
 </p>
 
 <p align="center">
-  <a href="https://pjraowarrior021-gif.github.io/graphify-repos/">Open Live Graph</a> ·
+  <a href="https://pjraowarrior021-gif.github.io/Graphify-Repos/">Open Live Graph</a> ·
   <a href="GRAPH_REPORT.md">Full Audit Report</a> ·
   <a href="#whats-mapped">What's mapped</a> ·
   <a href="#view-locally">Run locally</a>
@@ -34,11 +34,11 @@ Because the full merged graph goes past 5,000 nodes, [`index.html`](index.html) 
 
 | Repository | Nodes | Edges | Communities |
 | :--- | ---: | ---: | ---: |
-| [`AI-Resume-Builder`](https://github.com/pjraowarrior021-gif/AI-resume-builder) | 3,447 | 8,362 | 173 |
-| [`Mirrora`](https://github.com/pjraowarrior021-gif/mirrora) | 1,925 | 5,641 | 74 |
-| [`WhatsApp-AI-Assistant`](https://github.com/pjraowarrior021-gif/whatsapp-ai-assistant) | 1,850 | 4,840 | 87 |
-| [`My-Portfolio-Website`](https://github.com/pjraowarrior021-gif/my-portfolio-website) | 786 | 1,595 | 40 |
-| [`My-Repo`](https://github.com/pjraowarrior021-gif/My-repo) | 25 | 27 | 5 |
+| [`AI-Resume-Builder`](https://github.com/pjraowarrior021-gif/AI-Resume-Builder) | 3,447 | 8,362 | 173 |
+| [`Mirrora`](https://github.com/pjraowarrior021-gif/Mirrora) | 1,925 | 5,641 | 74 |
+| [`WhatsApp-AI-Assistant`](https://github.com/pjraowarrior021-gif/WhatsApp-AI-Assistant) | 1,850 | 4,840 | 87 |
+| [`My-Portfolio-Website`](https://github.com/pjraowarrior021-gif/My-Portfolio-Website) | 786 | 1,595 | 40 |
+| [`My-Repo`](https://github.com/pjraowarrior021-gif/My-Repo) | 25 | 27 | 5 |
 | [`My-First-Website`](https://github.com/pjraowarrior021-gif/My-First-Website) | 6 | 5 | 1 |
 
 **Merged total:** 7,998 nodes · 20,470 edges · 290 communities (41 shared external nodes unified).
@@ -50,8 +50,8 @@ It's a plain static site with no build step.
 1. **Clone the repo**
 
    ```bash
-   git clone https://github.com/pjraowarrior021-gif/graphify-repos.git
-   cd graphify-repos
+   git clone https://github.com/pjraowarrior021-gif/Graphify-Repos.git
+   cd Graphify-Repos
    ```
 
 2. **Open it in a browser**
